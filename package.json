@@ -2,19 +2,13 @@
   "name": "imana_api",
   "version": "1.0.0",
   "description": "Mini API for my management applications",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "test": "node --test"
   },
   "keywords": [],
   "author": "Nsengimana Francois",
   "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "^11.21.0",
-      "onFail": "download"
-    }
-  },
   "type": "module"
 }

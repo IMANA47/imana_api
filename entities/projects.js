@@ -1,6 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises"
+import { fileURLToPath } from "node:url"
+import { dirname, resolve } from "node:path"
 
-const path = 'db/projects.json'
+const path = resolve(dirname(fileURLToPath(import.meta.url)), '../db/projects.json')
 
 export async function getProjects() {
     const jsonData = await readFile(path, 'utf8')

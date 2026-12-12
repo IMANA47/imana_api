@@ -1,6 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises"
+import { fileURLToPath } from "node:url"
+import { dirname, resolve } from "node:path"
 
-const path = 'db/users.json'
+const path = resolve(dirname(fileURLToPath(import.meta.url)), '../db/users.json')
 
 export async function getUsers(hidePass = false) {
     const jsonData = await readFile(path, 'utf8')
